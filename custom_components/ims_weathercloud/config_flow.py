@@ -27,11 +27,8 @@ from homeassistant.helpers.selector import (
     SelectSelectorMode,
 )
 
-from .theme_installer import NEW_THEME_SENTINEL, async_discover_themes
 from .const import (
     CONF_CUSTOM_ICONS,
-    CONF_ICONS_TARGET,
-    THEME_NAME,
     CONF_CITY,
     CONF_IMS_INTERVAL,
     CONF_LANGUAGE,
@@ -441,11 +438,10 @@ class ImsWeathercloudConfigFlow(ConfigFlow, domain=DOMAIN):
 
 
 class ImsWeathercloudOptionsFlow(OptionsFlow):
-    """Options: settings + optional custom-icons theme picker (second screen)."""
+    """Options: language, intervals, custom icons, station location."""
 
     def __init__(self, config_entry: ConfigEntry) -> None:
         self._config_entry = config_entry
-        self._pending: dict[str, Any] = {}
 
     async def async_step_init(
         self, user_input: dict[str, Any] | None = None
@@ -454,17 +450,7 @@ class ImsWeathercloudOptionsFlow(OptionsFlow):
         options = self._config_entry.options
 
         if user_input is not None:
-            self._pending = dict(user_input)
-            was_on = options.get(CONF_CUSTOM_ICONS, data.get(CONF_CUSTOM_ICONS, False))
-            now_on = user_input.get(CONF_CUSTOM_ICONS)
-            prev_target = options.get(CONF_ICONS_TARGET, data.get(CONF_ICONS_TARGET))
-
-            if now_on and (not was_on or not prev_target):
-                return await self.async_step_icons()
-
-            # otherwise keep the existing target (if any) and finish now
-            self._pending[CONF_ICONS_TARGET] = prev_target or NEW_THEME_SENTINEL
-            return self.async_create_entry(title="", data=self._pending)
+            return self.async_create_entry(title="", data=user_input)
 
         schema = vol.Schema(
             {
@@ -499,33 +485,3 @@ class ImsWeathercloudOptionsFlow(OptionsFlow):
                 }
             )
         return self.async_show_form(step_id="init", data_schema=schema)
-
-    async def async_step_icons(
-        self, user_input: dict[str, Any] | None = None
-    ) -> ConfigFlowResult:
-        if user_input is not None:
-            self._pending[CONF_ICONS_TARGET] = user_input[CONF_ICONS_TARGET]
-            return self.async_create_entry(title="", data=self._pending)
-
-        themes = await async_discover_themes(self.hass)
-        options = [
-            SelectOptionDict(value=NEW_THEME_SENTINEL, label=f"➕ New theme ({THEME_NAME})")
-        ] + [SelectOptionDict(value=name, label=name) for name in themes]
-
-        prev = self._config_entry.options.get(
-            CONF_ICONS_TARGET,
-            self._config_entry.data.get(CONF_ICONS_TARGET, NEW_THEME_SENTINEL),
-        )
-        if prev not in themes and prev != NEW_THEME_SENTINEL:
-            prev = NEW_THEME_SENTINEL
-
-        schema = vol.Schema(
-            {
-                vol.Required(CONF_ICONS_TARGET, default=prev): SelectSelector(
-                    SelectSelectorConfig(
-                        options=options, mode=SelectSelectorMode.DROPDOWN
-                    )
-                )
-            }
-        )
-        return self.async_show_form(step_id="icons", data_schema=schema)

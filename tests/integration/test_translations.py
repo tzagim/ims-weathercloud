@@ -30,7 +30,6 @@ CONFIG_FIELDS = {
 OPTIONS_FIELDS = {
     "init": ["language", "ims_interval", "wc_interval", "custom_icons",
              "station_location"],
-    "icons": ["icons_target"],
 }
 CONFIG_ERRORS = ["ims_invalid", "ims_cities_unavailable", "weathercloud_invalid",
                  "weathercloud_auth", "already_configured"]

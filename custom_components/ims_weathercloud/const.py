@@ -138,7 +138,6 @@ def locality_name(entry: Any, data: Any) -> str:
 
 # --- custom weather icons (theme) ---------------------------------------
 CONF_CUSTOM_ICONS = "custom_icons"
-CONF_ICONS_TARGET = "icons_target"  # theme to inject into, or "__new__"
 # Put the Weathercloud station's position on the weather entity (map card).
 CONF_STATION_LOCATION = "station_location"
 DEFAULT_STATION_LOCATION = True

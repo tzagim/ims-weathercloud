@@ -64,13 +64,6 @@
           "custom_icons": "Use custom weather icons",
           "station_location": "Show the Weathercloud station on the map (adds its position to the weather entity)"
         }
-      },
-      "icons": {
-        "title": "Custom weather icons",
-        "description": "Choose which theme to add the weather icons to, or create a new one.",
-        "data": {
-          "icons_target": "Target theme"
-        }
       }
     }
   },
