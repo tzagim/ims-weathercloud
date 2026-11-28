@@ -1,3 +1,10 @@
+[![GitHub Release](https://img.shields.io/github/release/tzagim/ims-weathercloud.svg?style=for-the-badge)](https://github.com/tzagim/ims-weathercloud/releases)
+[![License](https://img.shields.io/github/license/tzagim/ims-weathercloud.svg?style=for-the-badge)](LICENSE)
+[![marketplace_badge](https://img.shields.io/badge/Marketplace-Default-cyan.svg?style=for-the-badge)](https://github.com/hacs/default)
+[![Project Maintenance](https://img.shields.io/badge/maintainer-tzagim-purple.svg?style=for-the-badge)](https://github.com/tzagim)
+![Github](https://img.shields.io/github/followers/tzagim.svg?style=for-the-badge)
+[![GitHub Activity](https://img.shields.io/github/last-commit/tzagim/ims-weathercloud?style=for-the-badge)](https://github.com/tzagim/ims-weathercloud/commits/main)
+
 <div dir="rtl">
 
 # IMS + Weathercloud
@@ -21,7 +28,7 @@
 
 או ללחוץ על הכפתור הבא, שפותח את ההרחבה ישירות ב-Marketplace:
 
-[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?category=integration&repository=ims-weathercloud&owner=tzagim)
+[![Add to Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?category=integration&repository=ims-weathercloud&owner=tzagim)
 
 <details>
 <summary><strong>אם ההרחבה לא מופיעה בחיפוש: הוספה כמאגר מותאם אישית</strong></summary>
