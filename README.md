@@ -2,7 +2,6 @@
 [![License](https://img.shields.io/github/license/tzagim/ims-weathercloud.svg?style=for-the-badge)](LICENSE)
 [![marketplace_badge](https://img.shields.io/badge/Marketplace-Default-cyan.svg?style=for-the-badge)](https://github.com/hacs/default)
 [![Project Maintenance](https://img.shields.io/badge/maintainer-tzagim-purple.svg?style=for-the-badge)](https://github.com/tzagim)
-![Github](https://img.shields.io/github/followers/tzagim.svg?style=for-the-badge)
 [![GitHub Activity](https://img.shields.io/github/last-commit/tzagim/ims-weathercloud?style=for-the-badge)](https://github.com/tzagim/ims-weathercloud/commits/main)
 
 <div dir="rtl">
