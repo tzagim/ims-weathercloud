@@ -13,22 +13,26 @@
 
 הרכיב הוא עטיפה דקה סביב שתי ספריות PyPI מתוחזקות ([`weatheril`](https://github.com/t0mer/py-weatheril), [`weathercloud`](https://github.com/MauroDruwel/weathercloud-py)).
 
-## התקנה (HACS)
-### התקנה אוטומטית (מומלץ)
-יש ללחוץ על הכפתור הבא (יש לאשר את הוספת המאגר)
+## התקנה (Marketplace)
+ההרחבה נמצאת בקטלוג הרשמי של Marketplace:
+
+1. Marketplace ← לחפש **IMS + Weathercloud**.
+2. לפתוח את ההרחבה וללחוץ על **הורדה** (Download).
+
+או ללחוץ על הכפתור הבא, שפותח את ההרחבה ישירות ב-Marketplace:
 
 [![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?category=integration&repository=ims-weathercloud&owner=tzagim)
 
 <details>
-<summary><strong>התקנה ידנית</strong></summary>
+<summary><strong>אם ההרחבה לא מופיעה בחיפוש: הוספה כמאגר מותאם אישית</strong></summary>
 
-1. HACS ← Integrations ← Menu (⋮) ← **Custom repositories**.
+1. Marketplace ← Menu (⋮) ← **Custom repositories**.
 2. יש להדביק את הכתובת ```https://github.com/tzagim/ims-weathercloud```, קטגוריה **Integration**, והוספה.
-3. ללחוץ על התקנה
+3. לחפש את **IMS + Weathercloud** וללחוץ על **הורדה**.
 
 </details>
 
-לאחר הההתקנה יש לבצע **הפעלה מחדש** של Home Assistant.
+לאחר ההתקנה יש לבצע **הפעלה מחדש** של Home Assistant.
 
 כאשר המערכת עלתה שוב יש ללחוץ על הכפתור הבא:
 
