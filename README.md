@@ -80,7 +80,31 @@ frontend:
 ```
 לאחר ההוספה יש להפעיל מחדש את Home Assistant.
 
-במידה ולא הייתה לך ערכת נושא, ההרחבה תייצר לך אחת כזו עם האייקונים החדשים, אם יש לך ערכת נושא, ההרחבה יודעת להזריק אל תוך ערכת הנושא שתבחר, גם אם ערכת הנושא שלך נמצאת במיקום אחר.
+כשהאפשרות מופעלת, ההרחבה יוצרת ערכת נושא משלה בשם `weather_animation_icons`, בקובץ `themes/weather_animation_icons.yaml`. את ערכת הנושא בוחרים בפרופיל המשתמש.
+
+ההרחבה לא משנה קובצי ערכות נושא אחרים. היא כותבת ומוחקת רק את הקובץ שהיא עצמה יצרה: הקובץ נמחק כשמכבים את האפשרות או כשמסירים את ההרחבה.
+
+כדי להשתמש באייקונים בתוך ערכת נושא משלך, יש להעתיק את השורות הבאות אל תוך ערכת הנושא (תחת שם ערכת הנושא). השורות מופיעות גם בהתראה שמתקבלת בהפעלת האפשרות:
+
+```yaml
+  weather-icon-clear-night: url("/ims_weathercloud/weather_icons/clear-night.svg")
+  weather-icon-cloudy: url("/ims_weathercloud/weather_icons/cloudy.svg")
+  weather-icon-exceptional: url("/ims_weathercloud/weather_icons/exceptional.svg")
+  weather-icon-fog: url("/ims_weathercloud/weather_icons/fog.svg")
+  weather-icon-hail: url("/ims_weathercloud/weather_icons/hail.svg")
+  weather-icon-lightning: url("/ims_weathercloud/weather_icons/lightning.svg")
+  weather-icon-lightning-rainy: url("/ims_weathercloud/weather_icons/lightning.svg")
+  weather-icon-partlycloudy: url("/ims_weathercloud/weather_icons/partlycloudy.svg")
+  weather-icon-pouring: url("/ims_weathercloud/weather_icons/pouring.svg")
+  weather-icon-rainy: url("/ims_weathercloud/weather_icons/rainy.svg")
+  weather-icon-snowy: url("/ims_weathercloud/weather_icons/snowy.svg")
+  weather-icon-snowy-rainy: url("/ims_weathercloud/weather_icons/snowy-rainy.svg")
+  weather-icon-sunny: url("/ims_weathercloud/weather_icons/sunny.svg")
+  weather-icon-windy: url("/ims_weathercloud/weather_icons/windy.svg")
+  weather-icon-windy-variant: url("/ims_weathercloud/weather_icons/windy-variant.svg")
+```
+
+> משדרגים מגרסה 1.2.1 ומטה והאייקונים הוזרקו לערכת נושא קיימת? השורות שהוזרקו נשארות בקובץ ולא יוסרו אוטומטית. אפשר למחוק אותן ידנית (השורות שמתחילות ב-`weather-icon-` וההערה `# Animated weather icons` שמעליהן).
 
 להלן האייקונים שיוצגו:
 
