@@ -6,7 +6,7 @@
 
 <div dir="rtl">
 
-# IMS + Weathercloud
+# Weather Israel (IMS + Weathercloud)
 
 אינטגרציה אחת ל-Home Assistant שמאחדת שני מקורות מזג אוויר:
 
@@ -22,7 +22,7 @@
 ## התקנה (Marketplace)
 ההרחבה נמצאת בקטלוג הרשמי של Marketplace:
 
-1. Marketplace ← לחפש **IMS + Weathercloud**.
+1. Marketplace ← לחפש **Weather Israel**.
 2. לפתוח את ההרחבה וללחוץ על **הורדה** (Download).
 
 או ללחוץ על הכפתור הבא, שפותח את ההרחבה ישירות ב-Marketplace:
@@ -34,7 +34,7 @@
 
 1. Marketplace ← Menu (⋮) ← **Custom repositories**.
 2. יש להדביק את הכתובת ```https://github.com/tzagim/ims-weathercloud```, קטגוריה **Integration**, והוספה.
-3. לחפש את **IMS + Weathercloud** וללחוץ על **הורדה**.
+3. לחפש את **Weather Israel** וללחוץ על **הורדה**.
 
 </details>
 
@@ -44,7 +44,7 @@
 
 [![Open your Home Assistant instance and show your integrations.](https://my.home-assistant.io/badges/integrations.svg)](https://my.home-assistant.io/redirect/integrations/)
 
-ללחוץ על "הוספת שילוב" ולחפש את "IMS + Weathercloud".
+ללחוץ על "הוספת שילוב" ולחפש את "Weather Israel".
 
 ## הגדרה
 

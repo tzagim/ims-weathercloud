@@ -36,7 +36,7 @@ OWNER_MARKER = "# Managed by IMS + Weathercloud - this file is created and remov
 
 _NOTIFY = {
     "he": {
-        "title": "אייקוני מזג אוויר - IMS + Weathercloud",
+        "title": "אייקוני מזג אוויר - Weather Israel",
         "created": (
             "אייקוני מזג האוויר המותאמים מוכנים בערכת הנושא **{theme}**.\n\n"
             "כדי להפעיל, יש לפתוח את הפרופיל שלך ולבחור את ערכת הנושא:\n\n{url}\n\n"
@@ -47,7 +47,7 @@ _NOTIFY = {
         ),
     },
     "en": {
-        "title": "IMS + Weathercloud icons",
+        "title": "Weather Israel icons",
         "created": (
             "Custom weather icons are ready in the **{theme}** theme.\n\n"
             "To enable them, open your profile and select the theme:\n\n{url}\n\n"

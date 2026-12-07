@@ -1,5 +1,5 @@
 {
-  "name": "IMS + Weathercloud",
+  "name": "Weather Israel (IMS + Weathercloud)",
   "render_readme": true,
   "homeassistant": "2024.11.0"
 }

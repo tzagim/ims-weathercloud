@@ -1,6 +1,6 @@
 {
   "domain": "ims_weathercloud",
-  "name": "IMS + Weathercloud integration",
+  "name": "Weather Israel (IMS + Weathercloud)",
   "categories": [
     "weather_alerts.forecasts"
   ],
@@ -19,5 +19,5 @@
     "weathercloud>=1.0.0,<2",
     "loguru>=0.7,<1"
   ],
-  "version": "1.3.0"
+  "version": "1.3.1"
 }

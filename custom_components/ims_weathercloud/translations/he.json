@@ -2,7 +2,7 @@
   "config": {
     "step": {
       "user": {
-        "title": "IMS + Weathercloud",
+        "title": "Weather Israel (IMS + Weathercloud)",
         "description": "בחירת שפה, ואופציונלית תחנת Weathercloud ותדירויות עדכון.",
         "data": {
           "language": "שפה",
@@ -56,7 +56,7 @@
   "options": {
     "step": {
       "init": {
-        "title": "הגדרות IMS + Weathercloud",
+        "title": "הגדרות Weather Israel",
         "data": {
           "language": "שפה",
           "ims_interval": "תדירות עדכון IMS (דקות)",
