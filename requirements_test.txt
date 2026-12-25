@@ -2,4 +2,4 @@ pytest-homeassistant-custom-component==0.13.375
 weathercloud>=1.0.0,<2
 weatheril~=0.41.0
 ## TEMP
-habluetooth<10
+habluetooth<11
