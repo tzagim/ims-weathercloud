@@ -16,10 +16,10 @@ from homeassistant.config_entries import SOURCE_REAUTH, ConfigEntryState
 from homeassistant.core import HomeAssistant
 from homeassistant.data_entry_flow import FlowResultType
 from homeassistant.helpers import device_registry as dr, entity_registry as er
-from pytest_homeassistant_custom_component.common import MockConfigEntry
+from pytest_homeassistant.common import MockConfigEntry
 
-try:  # helper only shipped by newer pytest-homeassistant-custom-component
-    from pytest_homeassistant_custom_component.components.diagnostics import (
+try:  # helper only shipped by newer pytest-homeassistant
+    from pytest_homeassistant.components.diagnostics import (
         get_diagnostics_for_config_entry,
     )
 except ImportError:  # pragma: no cover
